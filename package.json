@@ -1,0 +1,21 @@
+{
+  "name": "pdfsplitter",
+  "version": "1.0.0",
+  "description": "CLI tool to split a PDF into two parts at a page number.",
+  "bin": {
+    "pdfsplit": "./bin/pdfsplit.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node ./bin/pdfsplit.js"
+  },
+  "keywords": [
+    "pdf",
+    "cli",
+    "split"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

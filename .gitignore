@@ -1,0 +1,4 @@
+node_modules/
+sample.pdf
+sample-*.pdf
+/package-lock.json
